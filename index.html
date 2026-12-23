@@ -224,7 +224,7 @@ is on Rendezvous Algorithms for Cognitive Radio Networks. <br> --></p>
 				    <li><u>R. R. Vennam</u>, L. Wilson, <b>I. K. Jain</b>, D. Bharadia. Satellites are closer than you think: A near field MIMO approach for Ground stations. <b>[IEEE INFOCOM 2026]</b></li>
 				    <li><b>I. K. Jain</b>, <u>R. Vennam</u>, D. Bharadia. FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Networks. <b>[ACM MobiHoc 2025]</b></li>
 				    <li><u>A. Heidari</u>, A. Gupta, <b>I. K. Jain</b>, D. Bharadia. PhaseMO: A Universal Massive MIMO Architecture for Sustainable NextG. <b>[IEEE INFOCOM 2025]</b></li>
-				    <li><b>I. K. Jain</b>, <u>S. M. Suriyaa</u>, D. Bharadia. CommRad: Collaborative Learning for Sensing-Driven mmWave Networks. <b>[ACM SenSys 2024]</b></li>
+				    <li><b>I. K. Jain</b>, <u>S. M. Suriyaa</u>, D. Bharadia. CommRad: Context-Aware Sensing-Driven mmWave Networks. <b>[ACM SenSys 2024]</b></li>
 				    <li><b>I. K. Jain</b>, <u>R. R. Vennam</u>, R. Subbaraman, D. Bharadia. mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks. <b>[IEEE INFOCOM 2023]</b></li>
 				    <li><u>R. R. Vennam</u>, <b>I. K. Jain</b>, K. Bansal, <u>J. Orozco</u>, <u>P. Shukla</u>, A. Ranganathan, D. Bharadia. mmSpoof: Resilient Spoofing of Automotive Millimeter-wave Radars using Reflect Array. <b>[IEEE S&amp;P 2023]</b></li>
 				    <li><b>I. K. Jain</b>, R. Subbaraman, D. Bharadia. Two beams are better than one: Towards Reliable and High Throughput mmWave Links. <b>[ACM SIGCOMM 2021]</b></li>
@@ -242,333 +242,341 @@ is on Rendezvous Algorithms for Cognitive Radio Networks. <br> --></p>
                <section class="latest section">
                     <div class="section-inner"id="projects">
                         <h2 class="heading">Research Projects</h2>
-                        <div class="content">    
-<!-------------------------------------------------------------->
+                        <div class="content">
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://wayslab.github.io/beamformer/; image: https://wayslab.github.io/assets/images/beamformer/beamformer_architecture.png -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href=https://sensys.acm.org/2024/program/ >
-                                <img class="img-fluid project-image" src="assets/images/projects/commrad.png" alt="project CommRad" />
+                                <a class="col-md-4 col-12" href="https://wayslab.github.io/beamformer/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/beamformer.png" alt="BeamFormer architecture: beam-pattern encoding, latent processing, and beam-power estimation" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href=https://sensys.acm.org/2024/program/ >CommRad: Context-Aware Sensing-Driven Millimeter-Wave Networks <span style="color:orange;">[Sensys'24]</span></a></h3>
-                                    <p class="summary" style="color:#808080"><strong>IK Jain</strong>, Suriyaa, MM, D Bharadia</p> 
-					<p class="mb-2"> CommRad is a sensing-driven communication framework that unites wireless sensing capabilities of bi-static radio with the
-mono-static radar sensor at the base station to improve mmWave beam management and proactive blockage mitigation. The Radio sensor provides context to the Radar about the initial user, reflector, and blocker locations, and then the Radar aids in tracking mobile users, maintaining directional links via reflectors, and predicting blockage movements, resulting in robust and high-throughput directional
-links for all mobile users at all times.  </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href=https://arxiv.org/pdf/2407.08817 ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/commrad_sensys24_Ish_Jain.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-		<a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/assets/images/respic/5G/commrad_poster_qif.png" ><i class="fab fa-slideshare"></i>Poster</a> 
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=dfIJFsQHZpE&feature=youtu.be" ><i class="fas fa-video"></i>Video</a>
-<!-- 		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor" ><i class="fab fa-github"></i> Code</a>  -->
-                                </div><!--//desc-->  
-
-                        
+                                    <h3 class="title"><a href="https://wayslab.github.io/beamformer/">BeamFormer: Transformer-based Beam Management for 6G Networks <span style="color:orange;">[ACM MobiSys 2026; Featured Paper]</span></a></h3>
+                                    <p class="summary" style="color:#808080">S. Feng, <u>S. Kanjilal</u>, K. Qian, <strong>I. K. Jain</strong></p>
+                                    <p class="mb-2">BeamFormer reconstructs a full beam spectrum from a small set of received-signal-strength measurements, reducing the need for exhaustive beam sweeping. Its transformer combines beam-pattern encoding, a latent beam processor, and learned reference-beam selection. Evaluations use RF ray-tracing data and indoor/outdoor 28 GHz software-defined radio experiments; the paper reports 1.8 ms inference for a 1,600-beam spectrum.</p>
+                                    <a class="btn btn-cta-secondary" href="https://wayslab.github.io/beamformer/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://drive.google.com/file/d/1GZV0dATCsA6XVTItHGcy1isc4omjYavq/view?usp=sharing"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://docs.google.com/presentation/d/1S5SRPiGQjA7PhIXGK4lHNozuWb0I-MhZ/edit"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/Shunqiang-Feng/BeamFormer"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://ieee-dataport.org/documents/beamformer-ray-tracing-channel-dataset"><i class="fas fa-database"></i> Dataset</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/Shunqiang-Feng/BeamFormer-Dataset"><i class="fas fa-cogs"></i> Data Tools</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=qTIDyq9eI7w"><i class="fas fa-video"></i> Video</a>
+                                </div><!--//desc-->
                             </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
-                            <hr class="divider" />
-                            <div class="item row">
-                                <a class="col-md-4 col-12" href=https://wcsng.ucsd.edu/beamarmor/ >
-                                <img class="img-fluid project-image" src="assets/images/projects/beamarmor.png" alt="project BeamArmor" />
-                                </a>
-                                <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href=https://wcsng.ucsd.edu/beamarmor/ >MIMO-RIC: RAN Intelligent COntroller for MIMO xApps <span style="color:orange;">[Mobicom'24 Open AI-RAN Workshop]</span></a></h3>
-                                    <p class="summary" style="color:#808080">F Zumegen, <strong>IK Jain</strong>, D Bharadia</p> 
-					<p class="mb-2">
-MIMO-RIC is an open-source RAN intelligent controller tailored for MIMO applications. We enable the streaming of
-extensive 3D wireless channel measurements across antennas, subcarriers, and time, from RAN to MIMO-RIC, to develop various MIMO apps like beamforming and localization.
-We implemented MIMO-RIC on the srsRAN open-source
-platform using ZeroMQ messaging system for efficient, low-latency communication.   </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href=#><i class="far fa-file"></i> PDF</a> 
- 
-<!--                 <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/slides_beamarmor.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-		<a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/beamarmor_hotmobile_poster.pdf" ><i class="fab fa-slideshare"></i>Poster</a> 
-                <a class="btn btn-cta-secondary" href="https://edgeric.github.io/index.html" ><i class="fas fa-video"></i>Demos</a>
-		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor" ><i class="fab fa-github"></i> Code</a>  -->
-                                </div><!--//desc-->  
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->				
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/arraylink/; image: https://ucsdwcsng.github.io/assets/images/arraylink/arraylink_motivation.png -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href=https://wcsng.ucsd.edu/beamarmor/ >
-                                <img class="img-fluid project-image" src="assets/images/projects/beamarmor.png" alt="project BeamArmor" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/arraylink/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/arraylink.png" alt="ArrayLink compares a single-stream parabolic dish with distributed phased arrays supporting multiple streams" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href=https://wcsng.ucsd.edu/beamarmor/ >BeamArmor: Anti-Jamming in 5G Cellular Networks with MIMO Null-steering <span style="color:orange;">[Hotmobile'24], [Milcom'23 Demo]</span></a></h3>
-                                    <p class="summary" style="color:#808080">F Zumegen, <strong>IK Jain</strong>, D Bharadia</p> 
-					<p class="mb-2"> BeamArmor is a practical real-time application to monitor and mitigate jamming attacks in cellular networks while being hosted on a custom cellular Radio Access Network (RAN) controller.
-The RAN controller is built with the open-source RAN stack srsRAN and employs beam-nulling techniques to create nulls towards a jammer in real-time while efficiently managing computational resources, meeting the time requirements of the cellular network's physical layer functionalities, and seamlessly integrating with srsRAN.  </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href=https://wcsng.ucsd.edu/files/beamarmor.pdf ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/slides_beamarmor.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-		<a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/beamarmor_hotmobile_poster.pdf" ><i class="fab fa-slideshare"></i>Poster</a> 
-                <a class="btn btn-cta-secondary" href="https://edgeric.github.io/index.html" ><i class="fas fa-video"></i>Demos</a>
-		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor" ><i class="fab fa-github"></i> Code</a> 
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/arraylink/">Satellites are closer than you think: A near field MIMO approach for Ground stations <span style="color:orange;">[IEEE INFOCOM 2026]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><u>R. R. Vennam</u>, L. Wilson, <strong>I. K. Jain</strong>, D. Bharadia</p>
+                                    <p class="mb-2">ArrayLink combines multiple small phased-array panels into a distributed satellite ground station. Coherent combining provides antenna gain, while a large distributed aperture enables near-field focusing and line-of-sight MIMO spatial multiplexing. The study evaluates multi-stream satellite links through theory and simulation, with scaled hardware experiments validating the beamforming behavior. The project includes implementation resources, presentation slides, a poster, and a demonstration.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/arraylink/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/arraylink_paper.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/arraylink_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/ArrayLink"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=HJBeDMcrmWs"><i class="fas fa-video"></i> Demo</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/arraylink_poster.pdf"><i class="far fa-image"></i> Poster</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://wayslab.github.io/cellsense/; image: https://wayslab.github.io/assets/images/cellsense/cellsense.png -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href=https://wcsng.ucsd.edu/mmsubarray/ >
-                                <img class="img-fluid project-image" src="assets/images/projects/mmsubarray.png" alt="project mmSubArray	" />
+                                <a class="col-md-4 col-12" href="https://wayslab.github.io/cellsense/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/cellsense.png" alt="CellSense parameter-estimation, clutter-suppression, and target-tracking pipeline" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href=https://wcsng.ucsd.edu/beamarmor/ >mmSubArray: Enabling Joint Satellite-Terrestrial Networks in Millimeter-wave Band <span style="color:orange;">[SmallSat'24]</span></a></h3>
-                                    <p class="summary" style="color:#808080">R Vennam, <strong>IK Jain</strong>, N Bhat, Suriyaa MM, D Bharadia</p> 
-					<p class="mb-2"> mmSubArray is an array of Sub-band Phased Arrays, a novel solution utilizing commercial off-the-shelf phased arrays to achieve full-spectrum utilization and enable joint satellite and terrestrial networks. It enables strategic beam-nulling to specific overlapping frequency bands at specific directions while other frequencies and directions can be simultaneously used for communication.  </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href=https://wcsng.ucsd.edu/files/mmsubarray.pdf ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/Smallsat-mmSubArray.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-<!-- 		<a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/beamarmor_hotmobile_poster.pdf" ><i class="fab fa-slideshare"></i>Poster</a>  -->
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/embed/uGWcX8MJM4Y" ><i class="fas fa-video"></i>Video</a>
-<!-- 		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor" ><i class="fab fa-github"></i> Code</a>  -->
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://wayslab.github.io/cellsense/">CellSense: A Sub-6 GHz Cellular ISAC System for Clutter-Robust Passive Sensing <span style="color:orange;">[IEEE MILCOM 2026]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><u>B. Kumar</u>, <strong>I. K. Jain</strong>, V. K. Shah</p>
+                                    <p class="mb-2">CellSense adds passive target localization and tracking to a sub-6 GHz 5G cellular stack using standard reference signals. It combines multipath parameter estimation with clutter suppression, data association, and multi-frame tracking. Sionna link-level simulations are evaluated separately from USRP/OpenAirInterface experiments. In the cluttered indoor hardware testbed, the paper reports a 76% detection probability and 1.28 m localization error; it also studies the tradeoff between pilot density, sensing accuracy, and communication throughput.</p>
+                                    <a class="btn btn-cta-secondary" href="https://wayslab.github.io/cellsense/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://arxiv.org/pdf/2606.07900"><i class="far fa-file"></i> PDF</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/Tiny-Twin/; image: https://ucsdwcsng.github.io/files/TinyTwin_DySpan.pdf (Figure 1c, cropped from page 2) -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/dpa/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/mmflexible.png" alt="project mmFlexible" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/Tiny-Twin/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/tiny-twin.png" alt="Tiny-Twin Figure 1c: a full-stack cellular digital twin with plug-and-play wireless channels and software user equipment" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/dpa/" >mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks <span style="color:orange;">[Infocom'23]</span></a></h3>
-                                    <p class="summary" style="color:#808080"><strong>IK Jain</strong>, RR Vennam, R Subbaraman, D Bharadia</p> 
-					<p class="mb-2">Millimeter-wave bands support 100$\times$ more bandwidth than sub-6 systems, which could have easily been used to scale mmWave connectivity to hundreds or thousands of devices in a network, but it is limited to only a few devices. The underlying problem is not the availability of resources but the inefficient distribution of those resources to all users. The resource distribution in mmWave is limited to time-based scheduling, which serves one user at a time using a single directional beam.
-					 Our system, mmFlexible, deploys a new antenna array for frequency-dependent beamforming, where different frequency slices of the mmWave signal are beamformed in different directions with the same pencil beam. </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmflexible.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/slides_mmflexible.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://youtu.be/Xo1JbZHfBCY" ><i class="fas fa-video"></i>Video</a>
-		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/dpa" ><i class="fab fa-github"></i> Code</a> 
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/Tiny-Twin/">Tiny-Twin: A CPU-Native Full-stack Digital Twin for NextG Cellular Networks <span style="color:orange;">[IEEE DySPAN 2026]</span></a></h3>
+                                    <p class="summary" style="color:#808080">A. Mamaghani, <u>U. Ghosh</u>, S. Shakkottai, D. Bharadia, <strong>I. K. Jain</strong></p>
+                                    <p class="mb-2">Tiny-Twin combines time-varying, multi-tap channel convolution with a complete OpenAirInterface 5G protocol stack on commodity CPUs. Per-user channel isolation and replayable channel traces support repeatable RAN and end-to-end application experiments without dedicated RF hardware. Real-time controller integration and monitoring expose protocol behavior and application performance. The open-source implementation provides a practical platform between simplified network simulators and specialized hardware emulators.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/Tiny-Twin/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/TinyTwin_DySpan.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/Tiny_Twin"><i class="fab fa-github"></i> Code</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/dpa/; image: https://arxiv.org/pdf/2606.01454 (Figure 1, cropped from page 1) -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/mmspoof/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/mmspoof.png" alt="project mmSpoof" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/dpa/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/flexlink.png" alt="FlexLink Figure 1 compares coupled control/data transmission with decoupled control and data beams" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/mmspoof/" >mmSpoof: Resilient Spoofing of Automotive Millimeter-wave Radars using Reflect Array <span style="color:orange;">[IEEE S&P'23]</span></a></h3>
-                                    <p class="summary" style="color:#808080">RR Vennam, <strong>IK Jain</strong>, K Bansal, J Orozco, P Shukla, A Ranganathan, D Bharadia</p> 
-					<p class="mb-2">We show that FMCW automotive radars are vulnerable to spoofing attacks that can cause sensor malfunction and potentially lead to accidents. We present a "reflect array" spoofing device that manipulates the FMCW signal to carry out the attack. </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmspoof.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmspoof_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/embed/Lx6Hn4g7ItQ" ><i class="fas fa-video"></i>Video</a>
-		
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/dpa/">FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Networks <span style="color:orange;">[ACM MobiHoc 2025]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><strong>I. K. Jain</strong>, <u>R. Vennam</u>, D. Bharadia</p>
+                                    <p class="mb-2">FlexLink uses a delay-phased array to direct different frequency resources toward control and data beams at the same time. Jointly programming per-antenna delays and phases creates multiple narrow beams while preserving per-beam gain. The paper develops fast beam configuration and validates the design on a custom 4-7 GHz hardware prototype, demonstrating nearly double the spectral efficiency of conventional phased-array operation. The shared DPA repository includes code associated with both FlexLink and mmFlexible.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/dpa/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://arxiv.org/pdf/2606.01454"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/dpa"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://doi.org/10.1145/3704413.3764470"><i class="far fa-file"></i> DOI</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/PhaseMO/; image: https://ucsdwcsng.github.io/assets/images/PhaseMO_cover.jpg -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href=# >
-                                <img class="img-fluid project-image" src="assets/images/projects/hotcarbon22.png" alt="project Hotcarbon" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/PhaseMO/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/phasemo.jpg" alt="PhaseMO sample interleaving, a shared digital-to-analog converter, and fast phase shifters" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/hotcarbon/" >Multiple smaller base stations are greener than a single powerful one <span style="color:orange;">[HotCarbon 2022]</span></a></h3>
-                                    <p class="summary" style="color:#808080">A Gupta, <strong>IK Jain</strong>, D Bharadia</p> 
-					<p class="mb-2"> With uniform densification of base stations, the dependency on power amplifiers to transmit at unreasonable high powers reduces and opens the doors for greener wireless networks. At the same time, large-scale densification will lead to mushrooming of base-station hardware, which will start consuming more power. Hence, there exists a green-point of densification. Check out our short HotCarbon’22 workshop paper, which shows empirical models on green densification levels!  </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/hotc_paper.pdf" ><i class="far fa-file"></i>PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/HotCarbon_slides_pdf.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/embed/3H_-jbiaoF8?si=9zaAxXqVYxwdbB3z" ><i class="fas fa-video"></i>Video</a> 
-                                </div><!--//desc --> 
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/PhaseMO/">PhaseMO: A Universal Massive MIMO Architecture for Sustainable NextG <span style="color:orange;">[IEEE INFOCOM 2025]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><u>A. Heidari</u>, A. Gupta, <strong>I. K. Jain</strong>, D. Bharadia</p>
+                                    <p class="mb-2">PhaseMO adapts massive-MIMO processing to network load while keeping the antenna array available for coverage and beamforming gain. It interleaves digital streams and uses fast phase shifters to create virtual RF chains over shared hardware. The architecture aims to reduce power consumption at low load and scale spatial multiplexing as demand increases. The paper compares energy efficiency, throughput, and coverage with digital beamforming, hybrid beamforming, and antenna muting.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/PhaseMO/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/PhaseMO_InfoComm25.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/PhaseMO_poster.pdf"><i class="far fa-image"></i> Poster</a>
+                                    <a class="btn btn-cta-secondary" href="https://doi.org/10.1109/INFOCOM55648.2025.11044781"><i class="far fa-file"></i> DOI</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/commrad/ -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/vrproj/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/vrproj.png" alt="project VRProj" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/commrad/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/commrad.png" alt="CommRad: Context-Aware Sensing-Driven mmWave Networks project illustration" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/vrproj/" >VRProj: Delivering 360-degree Video With Viewport-Adaptive Truncation <span style="color:orange;">[WPMC 2022]</span></a></h3>
-                                    <p class="summary" style="color:#808080">T Qiu, <strong>IK Jain</strong>, R Wu, P Cosman, D Bharadia</p> 
-					<p class="mb-2"> We explore a new 3D-to-2D VR projection method called truncated square pyramid projection and show that it offers high flexibility for network and headset motion adaptation. </p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/vrproj.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-<!--                 <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmreliable_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=w2ZUX00-p_A" ><i class="fas fa-video"></i>Video</a> -->
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/commrad/">CommRad: Context-Aware Sensing-Driven mmWave Networks <span style="color:orange;">[ACM SenSys 2024]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><strong>I. K. Jain</strong>, <u>S. M. Suriyaa</u>, D. Bharadia</p>
+                                    <p class="mb-2">CommRad combines bi-static radio sensing with a monostatic radar to maintain directional mmWave links as users move or paths become blocked. Radio measurements identify users, reflectors, and blockers; radar tracking then helps select and maintain communication paths. The system is evaluated on a synchronized radio-radar testbed in indoor and outdoor scenarios. Against a non-collaborative baseline, the paper reports 2.5x higher median throughput and 8x higher 20th-percentile throughput.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/commrad/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/commrad.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/commrad_sensys24_Ish_Jain.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=dfIJFsQHZpE&amp;feature=youtu.be"><i class="fas fa-video"></i> Video</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/assets/images/respic/5G/commrad_poster_qif.png"><i class="far fa-image"></i> Poster</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://edgeric.ucsd.edu/beamarmor.html; image: https://wcsng.ucsd.edu/open-ai-ran-2024/assets/files/open-airan24-final8.pdf (Figure 1, cropped from page 1) -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/mmreliable/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/mmreliable.png" alt="project name mmReliable" />
+                                <a class="col-md-4 col-12" href="https://edgeric.ucsd.edu/beamarmor.html">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mimo-ric.png" alt="MIMO-RIC Figure 1 connects Open-RAN, a controller, and MIMO applications through channel measurements and control policies" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/mmreliable/" >Two beams are better than one: Towards Reliable and High Throughput mmWave Links <span style="color:orange;">[Sigcomm'21]</span></a></h3>
-                                	<p class="summary" style="color:#808080"><strong>IK Jain</strong>, R Subbaraman, D Bharadia</p>    
-				<p class="mb-2">  We show that a class of beamforming techniques called constructive multi-beam not only provides blockage resilience but also doubles the SNR leading to highly reliable and high throughput links compared to traditional single-beam links.
-					</p>
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmreliable.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmreliable_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=w2ZUX00-p_A" ><i class="fas fa-video"></i>Video</a>
-		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mmreliable" ><i class="fab fa-github"></i> Code</a> 
-                                </div><!--//desc-->  
+                                    <h3 class="title"><a href="https://edgeric.ucsd.edu/beamarmor.html">MIMO-RIC: RAN Intelligent Controller for MIMO xApps <span style="color:orange;">[ACM MobiCom Open-AI-RAN Workshop 2024]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><u>S. S. R. Jonnavithula</u>, <strong>I. K. Jain</strong>, D. Bharadia</p>
+                                    <p class="mb-2">MIMO-RIC exposes physical-layer channel measurements across antennas, subcarriers, and time to RAN applications. A ZeroMQ interface streams processed uplink channel estimates from srsRAN to the controller and returns control policies, supporting MIMO application development outside the real-time PHY processing path. A USRP-based testbed with commercial phones demonstrates jammer monitoring, beam nulling, and angle-based user localization. Related open-source controller code and a setup tutorial are available through the BeamArmor/EdgeRIC project.</p>
+                                    <a class="btn btn-cta-secondary" href="https://edgeric.ucsd.edu/beamarmor.html"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/open-ai-ran-2024/assets/files/open-airan24-final8.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor"><i class="fab fa-github"></i> Related Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://edgeric.ucsd.edu/beamarmor.html"><i class="fas fa-book"></i> Tutorial</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
 
-                        
-                            </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/beamarmor/ -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/mmobile/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/mmobile.png" alt="project name mMobile" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/beamarmor/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/beamarmor.png" alt="BeamArmor: Anti-Jamming in 5G Cellular Networks with MIMO Null-steering project illustration" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/mmobile/" >mMobile: Building a mmWave Testbed to Evaluate and Address Mobility Effects <span style="color:orange;">[mmNets'20]</span></a></h3>
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/beamarmor/">BeamArmor: Anti-Jamming in 5G Cellular Networks with MIMO Null-steering <span style="color:orange;">[Hotmobile'24], [Milcom'23 Demo]</span></a></h3>
+                                    <p class="summary" style="color:#808080">F Zumegen, <strong>IK Jain</strong>, D Bharadia</p>
+                                    <p class="mb-2">BeamArmor monitors and mitigates jamming through MIMO null steering in a software-defined cellular RAN. Its controller estimates interference and adjusts antenna weights to suppress the jammer while maintaining the desired communication link. Integration with srsRAN keeps the processing compatible with the RAN timing requirements. Over-the-air experiments in the paper demonstrate more than 10 dB of SNR improvement using two antennas. Public resources include the paper, implementation, slides, poster, and an operational tutorial.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/beamarmor/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/beamarmor.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/slides_beamarmor.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/beamarmor"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://edgeric.ucsd.edu/"><i class="fas fa-video"></i> Video</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/beamarmor_hotmobile_poster.pdf"><i class="far fa-image"></i> Poster</a>
+                                    <a class="btn btn-cta-secondary" href="https://edgeric.ucsd.edu/beamarmor.html"><i class="fas fa-book"></i> Tutorial</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/mmsubarray/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/mmsubarray/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mmsubarray.png" alt="mmSubArray: Enabling Joint Satellite and 5G Networks With Full-Spectrum Utilization in Millimeter-Wave Bands project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/mmsubarray/">mmSubArray: Enabling Joint Satellite and 5G Networks With Full-Spectrum Utilization in Millimeter-Wave Bands <span style="color:orange;">[SmallSat 2024]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><u>R. Vennam</u>, <strong>I. K. Jain</strong>, N. Bhat, <u>S. M. Suriyaa</u>, D. Bharadia</p>
+                                    <p class="mb-2">mmSubArray enables satellite ground-station backhaul and terrestrial 5G links to share mmWave spectrum. It divides the bandwidth into overlapping and non-overlapping subbands and assigns them to commercial phased-array subarrays. Directional transmission and null steering suppress interference in shared bands, while other subarrays serve backhaul links or terrestrial users. Simulations and hardware measurements evaluate the interference challenges and the effectiveness of the proposed coexistence approach.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/mmsubarray/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmsubarray.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmsubarray_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mmSubArray"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=uGWcX8MJM4Y"><i class="fas fa-video"></i> Video</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/dpa/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/dpa/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mmflexible.png" alt="mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/dpa/">mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks <span style="color:orange;">[Infocom'23]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><strong>IK Jain</strong>, RR Vennam, R Subbaraman, D Bharadia</p>
+                                    <p class="mb-2">mmFlexible enables directional frequency multiplexing: different parts of a wideband signal can be sent toward different users instead of assigning the entire band to a single pencil beam. A delay-phased array combines a programmable delay and phase shift at each antenna. The Frequency-Space to Delay-Antenna (FSDA) algorithm translates a desired frequency-direction response into array settings. Evaluation with measured mmWave channel traces studies multi-user scheduling and latency, with public code, presentation materials, and related channel datasets.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/dpa/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmflexible.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/slides_mmflexible.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/dpa"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=Xo1JbZHfBCY"><i class="fas fa-video"></i> Video</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/dpa_hotmobile_poster.pdf"><i class="far fa-image"></i> Poster</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mMobile"><i class="fas fa-database"></i> Dataset</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/mmspoof/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/mmspoof/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mmspoof.png" alt="mmSpoof: Resilient Spoofing of Automotive Millimeter-wave Radars using Reflect Array project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/mmspoof/">mmSpoof: Resilient Spoofing of Automotive Millimeter-wave Radars using Reflect Array <span style="color:orange;">[IEEE S&P'23]</span></a></h3>
+                                    <p class="summary" style="color:#808080">RR Vennam, <strong>IK Jain</strong>, K Bansal, J Orozco, P Shukla, A Ranganathan, D Bharadia</p>
+                                    <p class="mb-2">This project studies the physical-layer attack surface of automotive FMCW radar. A millimeter-wave reflect array manipulates reflected signals and can cause a radar to report misleading target measurements. The paper evaluates the effect on commercial automotive radar and discusses implications for sensing reliability. The lab provides the paper, presentation slides, and a demonstration video.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/mmspoof/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmspoof.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmspoof_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=Lx6Hn4g7ItQ"><i class="fas fa-video"></i> Video</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/hotcarbon/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/hotcarbon/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/hotcarbon22.png" alt="Multiple smaller base stations are greener than a single powerful one project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/hotcarbon/">Multiple smaller base stations are greener than a single powerful one <span style="color:orange;">[HotCarbon 2022]</span></a></h3>
+                                    <p class="summary" style="color:#808080">A Gupta, <strong>IK Jain</strong>, D Bharadia</p>
+                                    <p class="mb-2">This work studies when many simpler, lower-power cellular base stations can consume less energy than a smaller number of high-power stations. Shorter links reduce the transmit power needed to overcome propagation loss, but densification also increases the number of hardware platforms drawing power. An empirical model examines this balance among deployment density, capacity, transmit power, and hardware cost, motivating a greener operating point for future cellular networks.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/hotcarbon/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/hotc_paper.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/HotCarbon_slides_pdf.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=3H_-jbiaoF8"><i class="fas fa-video"></i> Video</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/vrproj/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/vrproj/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/vrproj.png" alt="VRProj: Delivering 360-degree Video With Viewport-Adaptive Truncation project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/vrproj/">VRProj: Delivering 360-degree Video With Viewport-Adaptive Truncation <span style="color:orange;">[WPMC 2022]</span></a></h3>
+                                    <p class="summary" style="color:#808080">T Qiu, <strong>IK Jain</strong>, R Wu, P Cosman, D Bharadia</p>
+                                    <p class="mb-2">VRProj adapts 360-degree video delivery to changing network bitrate and headset motion using a truncated-square-pyramid projection. A tunable truncation parameter reallocates video quality across spatial regions rather than relying on a fixed equirectangular or cubemap representation. The evaluation compares decoded video quality with a non-adaptive baseline using PSNR and VMAF, showing how projection choices can improve the viewing experience under bandwidth constraints.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/vrproj/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/vrproj.pdf"><i class="far fa-file"></i> PDF</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/mmreliable/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/mmreliable/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mmreliable.png" alt="Two beams are better than one: Towards Reliable and High Throughput mmWave Links project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/mmreliable/">Two beams are better than one: Towards Reliable and High Throughput mmWave Links <span style="color:orange;">[Sigcomm'21]</span></a></h3>
+                                    <p class="summary" style="color:#808080"><strong>IK Jain</strong>, R Subbaraman, D Bharadia</p>
+                                    <p class="mb-2">mmReliable maintains multiple constructive propagation paths instead of relying on a single directional beam. It optimizes beam angles, phases, and amplitudes and tracks user motion so that an unblocked path can continue carrying traffic when another path is obstructed. The implementation uses a 28 GHz, 400 MHz-bandwidth testbed with a 64-element phased array and 5G NR waveforms. Indoor and outdoor experiments evaluate the throughput-reliability tradeoff under blockage and mobility; code and related channel datasets are public.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/mmreliable/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmreliable.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmreliable_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mmReliable"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=w2ZUX00-p_A"><i class="fas fa-video"></i> Video</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mMobile"><i class="fas fa-database"></i> Dataset</a>
+                                </div><!--//desc-->
+                            </div><!--//item-->
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/mmobile/ -->
+                            <div class="item row">
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/mmobile/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/mmobile.png" alt="mMobile: Building a mmWave Testbed to Evaluate and Address Mobility Effects project illustration" loading="lazy" />
+                                </a>
+                                <div class="desc col-md-8 col-12">
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/mmobile/">mMobile: Building a mmWave Testbed to Evaluate and Address Mobility Effects <span style="color:orange;">[mmNets'20]</span></a></h3>
                                     <p class="summary" style="color:#808080"><strong>IK Jain</strong>, R Subbaraman, TH Sadarahalli, X Shao, H Lin, D Bharadia</p>
-					<p class="mb-2">We built a custom 5G NR compliant mmWave testbed at 28 GHz to evaluate beam management algorithms. We describe the architecture and challenges in building such a testbed. We then create a novel, low-complexity beam tracking algorithm by exploiting the 5G NR waveform structure. The algorithm can sustain almost twice the average throughput compared to the baseline.</p>
-<!--                     <p class="summary">Collaborators: Raghav Subbaraman, Tejas Harekrishna Sadarahalli, Xiangwei Shao, Hou-Wei Lin, Dinesh Bharadia</p> -->
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mmobile.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/mMobile_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://youtu.be/5vfE90wR03Q" ><i class="fas fa-video"></i>Video</a>
-		<a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mmobile" ><i class="fab fa-github"></i> Code</a> 
-                                </div><!--//desc-->  
-
-                        
+                                    <p class="mb-2">mMobile is a custom 28 GHz mmWave testbed for evaluating beam-management algorithms under mobility. The platform combines software-defined radios, phased arrays, and 5G NR-compatible waveforms to capture fine-grained channel behavior during real motion. The paper describes hardware and integration choices and evaluates a low-complexity tracking method that uses the waveform structure. An outdoor mobility dataset and supporting code are released to help researchers compare and improve beam-management algorithms.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/mmobile/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mmobile.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/mMobile_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=5vfE90wR03Q"><i class="fas fa-video"></i> Video</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ucsdwcsng/mMobile"><i class="fab fa-github"></i> Code &amp; Dataset</a>
+                                </div><!--//desc-->
                             </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->
+
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://ucsdwcsng.github.io/locap/ -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://wcsng.ucsd.edu/locap/" >
-                                <img class="img-fluid project-image" src="assets/images/projects/locap.png" alt="project name LocAP" />
+                                <a class="col-md-4 col-12" href="https://ucsdwcsng.github.io/locap/">
+                                    <img class="img-fluid project-image" src="assets/images/projects/locap.png" alt="LocAP: Autonomous Millimeter Accurate Mapping of WiFi Infrastructure project illustration" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://wcsng.ucsd.edu/locap/" >LocAP: Autonomous Millimeter Accurate Mapping of WiFi Infrastructure <span style="color:orange;">[NSDI'20]</span></a></h3>
-					<p class="summary">R Ayyalasomayajula, A Arun, C Wu, S Rajagopalan, S Ganesaraman, A Seetharaman, <strong>IK Jain</strong>, D Bharadia</p>
-                                    <p class="mb-2">LocAP is an autonomous system to physically map the environment and accurately locate the attributes of existing wireless infrastructure in the physical space down to the required stringent accuracy of 3 mm antenna separation and 3 degree deployment orientation median errors, whereas state-of-the-art algorithm reports 150 mm and 25 degree respectively.</p>
-<!--                     <p class="summary">Collaborators: Roshan Ayyalasomayajula, Aditya Arun, Chenfeng Wu, Shrivatsan Rajagopalan, Shreya Ganesaraman, Aravind Seetharaman, Dinesh Bharadia</p> -->
-                    
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-               
-                
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/LocAP_paper.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-                <a class="btn btn-cta-secondary" href="https://wcsng.ucsd.edu/files/LocAP_NSDI_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-                <a class="btn btn-cta-secondary" href="https://youtu.be/ZErYjC4Em5o" ><i class="fas fa-video"></i>Video</a>
-                                </div><!--//desc-->  
-
-                        
+                                    <h3 class="title"><a href="https://ucsdwcsng.github.io/locap/">LocAP: Autonomous Millimeter Accurate Mapping of WiFi Infrastructure <span style="color:orange;">[NSDI'20]</span></a></h3>
+                                    <p class="summary" style="color:#808080">R Ayyalasomayajula, A Arun, C Wu, S Rajagopalan, S Ganesaraman, A Seetharaman, <strong>IK Jain</strong>, D Bharadia</p>
+                                    <p class="mb-2">LocAP maps the physical environment and estimates the positions, antenna geometry, and deployment orientations of existing WiFi access points. These infrastructure attributes are needed by triangulation-based WiFi localization but are rarely known accurately in real deployments. LocAP automates their recovery rather than relying on detailed manual measurements. The paper reports median errors of 3 mm for antenna separation and 3 degrees for deployment orientation, supporting practical deployment of WiFi-based user localization.</p>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/locap/"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/LocAP_paper.pdf"><i class="far fa-file"></i> PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ucsdwcsng.github.io/files/LocAP_NSDI_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://www.youtube.com/watch?v=ZErYjC4Em5o"><i class="fas fa-video"></i> Video</a>
+                                </div><!--//desc-->
                             </div><!--//item-->
-<!-------------------------------------------------------------->
-<!-------------------------------------------------------------->                                    
-                             <hr class="divider" />
-                             <div class="item featured text-center">
-                                <h3 class="title">Wireless Virtual Reality <span style="color:orange;">[Mobicom'18 poster]</span> </h3>
-                                <p class="summary">Enabling low latency and reliable VR over mmWave networks</p>
+
+                            <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://dl.acm.org/citation.cfm?id=3267781 -->
+                            <div class="item featured text-center">
+                                <h3 class="title"><a href="https://dl.acm.org/citation.cfm?id=3267781">Wireless Virtual Reality <span style="color:orange;">[Mobicom'18 poster]</span> </a></h3>
+                                <p class="summary" style="color:#808080">A. Ravichandran, <strong>I. K. Jain</strong>, R. Hegazy, T. Wei, D. Bharadia</p>
                                 <div class="featured-image has-ribbon">
-                                    <a href="https://ishjain.github.io/assets/docs/mobicomPoster.pdf" >
-                                    <img class="img-fluid project-image" src="assets/images/projects/vr.png" alt="project name" />
-                                    </a>
-                                    <div class="ribbon">
-                                        <div class="text">Poster</div>
-                                    </div>
+                                    <a href="assets/docs/mobicomPoster.pdf"><img class="img-fluid project-image" src="assets/images/projects/vr.png" alt="Wireless Virtual Reality project illustration" loading="lazy" /></a>
+                                    <div class="ribbon"><div class="text">Poster</div></div>
                                 </div>
-                                    
-                                <div class="desc text-left">                                    
-                                    <p>We developed an optimization framework to transfer VR video over either WiFi or WiGig interface with high reliability and low latency. </p>
-				   
-                                </div><!--//desc-->         
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>-->   
-				<a class="btn btn-cta-secondary" href="https://dl.acm.org/citation.cfm?id=3267781" ><i class="far fa-file"></i>PDF </a> 
-				<a class="btn btn-cta-secondary" href="https://ishjain.github.io/assets/docs/mobicomPoster.pdf" ><i class="far fa-file"></i> Poster</a>
-<!-- 				<a class="btn btn-cta-secondary" href="https://ieeexplore.ieee.org/abstract/document/10014865" ><i class="far fa-file"></i>WPMC'22  paper pdf</a>  -->
-            
+                                <div class="desc text-left"><p>This project studies low-latency, reliable virtual-reality delivery over heterogeneous wireless links. An optimization framework chooses how VR traffic should use WiFi and WiGig to balance delivery latency and reliability. The MobiCom 2018 poster presents the approach and its application to bandwidth-intensive immersive video.</p></div>
+                                    <a class="btn btn-cta-secondary" href="https://dl.acm.org/citation.cfm?id=3267781"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="https://dl.acm.org/citation.cfm?id=3267781"><i class="far fa-file"></i> Paper</a>
+                                    <a class="btn btn-cta-secondary" href="assets/docs/mobicomPoster.pdf"><i class="far fa-image"></i> Poster</a>
                             </div><!--//item-->
 
-<!-------------------------------------------------------------->
-
-<!-------------------------------------------------------------->
                             <hr class="divider" />
+                            <!-- Sources checked 2026-12-22: https://github.com/ishjain/mmWave -->
                             <div class="item row">
-                                <a class="col-md-4 col-12" href="https://github.com/ishjain/mmWave" >
-                                <img class="img-fluid project-image" src="assets/images/projects/blockage_model.png" alt="project name" />
+                                <a class="col-md-4 col-12" href="https://github.com/ishjain/mmWave">
+                                    <img class="img-fluid project-image" src="assets/images/projects/blockage_model.png" alt="mmWave Blockage Analysis project illustration" loading="lazy" />
                                 </a>
                                 <div class="desc col-md-8 col-12">
-                                    <h3 class="title"><a href="https://github.com/ishjain/mmWave" >mmWave Blockage Analysis</a></h3>
-                                    <p class="summary"><strong>IK Jain</strong>, R Kumar, S Panwar</p>
-					<p class="mb-2">We analyze the impact of blockage by static buildings, mobile blockers, and self-blockage by the user's body through stochastic geometry. Our results indicate that the minimum density of BS required to satisfy the Quality of Service (QoS) requirements of Ultra-Reliable Low Latency Communication (URLLC) applications is mainly driven by reliability and latency constraints rather than coverage or capacity requirements.</p>
-				    <p class="summary"> Master's thesis at NYU Wireless with <a href="https://engineering.nyu.edu/faculty/shivendra-panwar" > Prof. Shivendra Panwar</a></p>
-        			    <p class="summary">Papers: <a href="https://ieeexplore.ieee.org/abstract/document/8493070" target="_blank"> ITC 2018 </a> and <a href="https://ieeexplore.ieee.org/abstract/document/8643739" > JSAC 2019 </a></p>
-                               <!-- <a class="btn btn-cta-secondary" href="#" target="_blank"><i class="fas fa-link"></i> Details</a>   -->
-				<a class="btn btn-cta-secondary" href="https://github.com/ishjain/mmWave" ><i class="fab fa-github"></i>Code</a> 
-				
-				<a class="btn btn-cta-secondary" href="https://ishjain.github.io/assets/docs/JSAC_Ish_Rajeev.pdf" ><i class="far fa-file"></i> PDF</a> 
- 
-				<a class="btn btn-cta-secondary" href="https://github.com/ishjain/mmWave/blob/master/ITC_slides.pdf" ><i class="fab fa-slideshare"></i>Slides</a> 
-				<a class="btn btn-cta-secondary" href="https://arxiv.org/pdf/1807.04397.pdf" ><i class="fas fa-book"></i>Thesis</a>
-                                </div><!--//desc-->  
-
-                        
+                                    <h3 class="title"><a href="https://github.com/ishjain/mmWave">mmWave Blockage Analysis</a></h3>
+                                    <p class="summary" style="color:#808080"><strong>IK Jain</strong>, R Kumar, S Panwar</p>
+                                    <p class="mb-2">This work models how buildings, mobile blockers, and self-blockage affect mmWave connectivity. Analytical models examine outage frequency and duration and how base-station density, placement, and connectivity to multiple stations influence reliability. The results distinguish coverage requirements from the stricter latency and reliability needs of ultra-reliable low-latency communication. The project includes journal and conference papers, analysis code, presentation slides, and a preprint.</p>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ishjain/mmWave"><i class="fas fa-link"></i> Project</a>
+                                    <a class="btn btn-cta-secondary" href="assets/docs/JSAC_Ish_Rajeev.pdf"><i class="far fa-file"></i> JSAC PDF</a>
+                                    <a class="btn btn-cta-secondary" href="https://ieeexplore.ieee.org/abstract/document/8493070"><i class="far fa-file"></i> ITC Paper</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ishjain/mmWave"><i class="fab fa-github"></i> Code</a>
+                                    <a class="btn btn-cta-secondary" href="https://github.com/ishjain/mmWave/blob/master/ITC_slides.pdf"><i class="fab fa-slideshare"></i> Slides</a>
+                                    <a class="btn btn-cta-secondary" href="https://arxiv.org/pdf/1807.04397.pdf"><i class="far fa-file"></i> Preprint</a>
+                                </div><!--//desc-->
                             </div><!--//item-->
+
 <!-------------------------------------------------------------->
    
 <!-------------------------------------------------------------->
